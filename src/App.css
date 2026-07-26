@@ -1,0 +1,20 @@
+.calculator-container {
+    padding: 20px;
+    font-family: sans-serif;
+}
+
+.inputs-container {
+    margin-bottom: 10px;
+}
+
+.input-number {
+    margin-right: 10px;
+}
+
+.buttons-container {
+    margin-bottom: 20px;
+}
+
+.btn-operator {
+    margin-right: 5px;
+}
